@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kimora Kelly</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f6f9;
+}
+
+header{
+    background:#0c2340;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header img{
+    width:140px;
+    border-radius:50%;
+    margin-top:10px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    background:#c8102e;
+}
+
+nav button{
+    background:none;
+    border:none;
+    color:white;
+    padding:16px 30px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+nav button:hover{
+    background:#9e0e25;
+}
+
+.section{
+    display:none;
+    padding:40px;
+    max-width:900px;
+    margin:auto;
+    background:white;
+    margin-top:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.active{
+    display:block;
+}
+
+h2{
+    color:#0c2340;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Kimora Kelly</h1>
+
+<img src="Kimora.PNG" alt="Kimora Kelly">
+
+<p>Business Administration Student | Gonzaga Women's Rowing</p>
+<p>714-369-3693 | kkelly6@zagmail.gonzaga.edu</p>
+</header>
+
+<nav>
+<button onclick="showSection('about')">About</button>
+<button onclick="showSection('resume')">Resume</button>
+<button onclick="showSection('athletics')">Athletics</button>
+<button onclick="showSection('contact')">Contact</button>
+</nav>
+
+<div id="about" class="section active">
+<h2>About Me</h2>
+<p>
+I am a Business Administration student at Gonzaga University and a member of the
+Gonzaga Women's Rowing Team. I enjoy working in team environments, building strong
+communication skills, and developing leadership through athletics and academics.
+</p>
+</div>
+
+<div id="resume" class="section">
+<h2>Resume</h2>
+
+<h3>Education</h3>
+<p>
+<strong>Gonzaga University</strong><br>
+Major: Business Administration<br>
+Expected Graduation: 2029
+</p>
+
+<p>
+<strong>Woodrow Wilson High School</strong><br>
+High School Diploma
+</p>
+
+<h3>Work Experience</h3>
+<p>
+<strong>Orange Coast Plumbing</strong><br>
+Desk Assistant / Manager's Assistant
+</p>
+
+<ul>
+<li>Answered phones and helped schedule customer appointments</li>
+<li>Assisted management with office organization</li>
+<li>Maintained records and supported daily operations</li>
+</ul>
+
+<h3>Skills</h3>
+<ul>
+<li>Communication</li>
+<li>Teamwork</li>
+<li>Customer Service</li>
+<li>Organization</li>
+</ul>
+
+</div>
+
+<div id="athletics" class="section">
+<h2>Athletics</h2>
+
+<p>
+<strong>Gonzaga Women's Rowing Team</strong>
+</p>
+
+<ul>
+<li>Train and compete at the collegiate level</li>
+<li>Balance academic and athletic commitments</li>
+<li>Develop discipline, teamwork, and resilience</li>
+</ul>
+
+</div>
+
+<div id="contact" class="section">
+<h2>Contact</h2>
+
+<p>Email: kkelly6@zagmail.gonzaga.edu</p>
+<p>Phone: 714-369-3693</p>
+
+</div>
+
+<script>
+
+function showSection(sectionId){
+
+let sections = document.querySelectorAll(".section");
+
+sections.forEach(function(section){
+section.classList.remove("active");
+});
+
+document.getElementById(sectionId).classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>
